@@ -6,3 +6,12 @@ active           = "#e8352c"
 scale-with-font  = true
 size-horizontal  = 26
 size-vertical    = 28
+
+[font]
+# Default 12. +2px; bar icons and height scale with it (scale-with-font).
+base-size = 14
+
+[popups]
+# Bar flyouts, dropdowns and popup cards: thin, softened border.
+border-width = 1
+border-alpha = 0.4
